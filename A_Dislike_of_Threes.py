@@ -1,0 +1,7 @@
+a=int(input())
+ans = 0
+while(a!=0):
+    digit = a%10
+    ans = ans*10+digit
+    a = a//10
+print(ans)

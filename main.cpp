@@ -1,21 +1,16 @@
-#include <iostream>
+#include <bits/stdc++.h>
+
+#define fastio                        \
+    ios_base::sync_with_stdio(false); \
+    cin.tie(NULL)
+
+#define endl "\n"
+
 using namespace std;
 
-int main(){
-    int n ;
-    cin >> n ;
-    int a , b , c ; 
-    for(int i = 0 ; i<n ; i++){
-
-        cin >> a >> b >> c ;
-        if(a+b == c){
-            cout << "+" ;
-
-        }
-        else {
-            cout << "-" ;
-        }
-    }
-
-
+int main()
+{
+    fastio;
+    
+    return 0;
 }

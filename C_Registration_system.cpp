@@ -1,25 +1,26 @@
-#include <bits/stdc++.h>
-
-#define fastio                        \
-    ios_base::sync_with_stdio(false); \
-    cin.tie(NULL)
-
-#define endl "\n"
-
+#include "bits/stdc++.h"
 using namespace std;
 
-int main()
-{
-    fastio;
-    int n ;
-    cin >> n ;
-    string in ;
+int main() {
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
 
-    for(int i = 1 ; i <=n ; i++){
+    int n;
+    cin >> n;
 
-        cin >> in ;
-        
+    unordered_map<string, int> db;
 
+    while (n--) {
+        string name;
+        cin >> name;
+
+        if (db[name] == 0) {
+            cout << "OK\n";
+        } else {
+            cout << name << db[name] << "\n";
+        }
+
+        db[name]++; 
     }
 
     return 0;
